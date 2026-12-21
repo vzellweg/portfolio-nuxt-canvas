@@ -29,6 +29,6 @@ useHead({ titleTemplate: () => appName })
         >About me <UIcon name="i-lucide-arrow-down-right" /></a>
       </div>
     </div>
-    <Plotter />
+    <Neurodevelopment />
   </section>
 </template>

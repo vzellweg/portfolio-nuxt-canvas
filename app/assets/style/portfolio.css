@@ -101,12 +101,6 @@ html.dark {--paper:#161615;--ink:#f7f6ed;--signal:#ff5931}
 .intro .controls {margin-top:2.2em;gap:2em}
 .more {gap:.45em;font-weight:500}
 .more:hover {text-decoration:underline}
-.instrument {position:relative}
-canvas {aspect-ratio:1;width:100%;height:auto;cursor:grab;touch-action:pan-y}
-canvas:active {cursor:grabbing}
-.instrument figcaption {justify-content:center;gap:.6em;margin-top:-1.8vw;position:relative}
-.instrument .micro {text-align:center;min-width:17ch}
-.instrument .circle {height:40px;width:40px;font-size:17px}
 #work {border-color:currentColor;padding-top:3vw}
 .work-head {display:flex;justify-content:space-between;align-items:center;margin-bottom:4vw}
 sup {font:500 .25em ui-monospace,monospace;letter-spacing:0;top:-2.3em;margin-left:.6em}
@@ -134,7 +128,6 @@ footer {background:var(--ink);color:var(--paper)}
   .hero .action {font-size:14px}
   .intro .controls {margin-top:24px;font-size:15px}
   .instrument {max-width:460px;margin:10px auto 0}
-  .instrument figcaption {margin-top:-8px}
   .index {display:block}
   .preview {display:none}
   .tiles .rows {grid-template-columns:1fr;gap:36px}
@@ -145,10 +138,3 @@ footer {background:var(--ink);color:var(--paper)}
   .method h2 {max-width:100%}
 
 }
-.instrument figcaption {justify-content:flex-end}
-.instrument .hint {margin-right:auto;display:flex;align-items:center;gap:10px}
-.hint span {font-size:18px}
-@media(max-width:1100px){.instrument .hint {display:none}.instrument figcaption {justify-content:center}}
-@media(prefers-reduced-motion:reduce){.auto-motion {display:none}}
-/* Hold the first frame until the interactive canvas takes over. */
-.instrument canvas:not([width]) {background:var(--signal);mask:url(/trefoil.webp) center/contain no-repeat}
