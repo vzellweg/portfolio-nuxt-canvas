@@ -23,7 +23,7 @@ export default defineNuxtConfig({
   },
 
   devtools: {
-    enabled: true,
+    enabled: false,
   },
   app: {
     head: {
@@ -36,13 +36,7 @@ export default defineNuxtConfig({
     },
   },
 
-  css: ['~/assets/style/main.css'],
-
-  router: {
-    options: {
-      scrollBehaviorType: 'smooth',
-    },
-  },
+  css: ['~/assets/style/main.css', '~/assets/style/portfolio.css'],
 
   site: {
     url: process.env.NUXT_PUBLIC_SITE_URL || 'https://www.victorz.dev',
@@ -52,7 +46,7 @@ export default defineNuxtConfig({
   },
 
   colorMode: {
-    preference: 'dark',
+    preference: 'system',
     fallback: 'dark',
   },
 
@@ -138,6 +132,7 @@ export default defineNuxtConfig({
   // OAuth credentials (STUDIO_GITHUB_CLIENT_ID / STUDIO_GITHUB_CLIENT_SECRET)
   // and an SSR deployment. See README "Content editing (Nuxt Studio)".
   studio: {
+    development: { sync: false },
     repository: {
       provider: 'github',
       owner: 'vzellweg',

@@ -20,7 +20,7 @@ useHead({
 </script>
 
 <template>
-  <div :key="route.fullPath">
+  <div :key="route.path">
     <NuxtLayout
       :name="layoutName"
       :page="doc"

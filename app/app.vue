@@ -70,14 +70,12 @@ defineShortcuts({
 <template>
   <Html
     :lang="locale"
-    class="bg-zinc-950 text-main font-geist transition-colors duration-300 selection:bg-white/60 selection:text-zinc-800"
+    class="font-geist"
   >
     <Body>
       <UApp>
-        <LayoutScrollToTop />
         <NuxtPage />
         <Toaster close-button />
-        <DotPattern class="absolute inset-0 -z-10 size-full fill-white/5 [mask-image:radial-gradient(white,transparent_85%)]" />
       </UApp>
     </Body>
   </Html>
