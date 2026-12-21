@@ -44,8 +44,8 @@ async function submitForm() {
 </script>
 
 <template>
-  <section class="mx-auto mt-4 flex max-w-4xl flex-col p-7 sm:mt-20">
-    <h1 class="font-testimonial text-white-shadow text-center text-4xl font-bold">
+  <section class="contact-page shell chapter">
+    <h1 class="text-center">
       <slot
         name="title"
         mdc-unwrap="p"
@@ -63,13 +63,12 @@ async function submitForm() {
         class="flex w-full max-w-[40rem] flex-col gap-3"
         @submit.prevent="submitForm"
       >
-        <!-- Fullname -->
+        <!-- Full name -->
         <UFormField
-          label="Fullname"
+          label="Full name"
           required
         >
           <UInput
-            id="full-name"
             v-model="fullname"
             class="w-full"
             type="text"
@@ -87,7 +86,6 @@ async function submitForm() {
           required
         >
           <UInput
-            id="email"
             v-model="email"
             class="w-full"
             type="email"
@@ -104,7 +102,6 @@ async function submitForm() {
           label="Phone"
         >
           <UInput
-            id="phone"
             v-model="phone"
             class="w-full"
             type="text"
@@ -121,7 +118,6 @@ async function submitForm() {
           required
         >
           <UInput
-            id="subject"
             v-model="subject"
             class="w-full"
             variant="none"
@@ -137,7 +133,6 @@ async function submitForm() {
           required
         >
           <UTextarea
-            id="message"
             v-model="message"
             class="w-full"
             autoresize
@@ -145,7 +140,7 @@ async function submitForm() {
             required
             name="message"
             :rows="4"
-            placeholder="Lets work together!"
+            placeholder="What would you like to talk about?"
           />
         </UFormField>
         <div class="flex justify-center">
@@ -163,7 +158,7 @@ async function submitForm() {
       <Divider class="my-10" />
       <div class="flex w-full flex-col items-center justify-between gap-4 sm:flex-row">
         <div class="flex flex-col gap-3">
-          <dd class="flex items-center gap-3 text-gray-400">
+          <dd class="flex items-center gap-3">
             <UIcon
               name="i-heroicons-phone"
               class="size-6"
@@ -173,7 +168,7 @@ async function submitForm() {
               {{ appConfig.phone }}
             </span>
           </dd>
-          <dd class="flex items-center gap-3 text-gray-400">
+          <dd class="flex items-center gap-3">
             <UIcon
               name="i-heroicons-envelope"
               class="size-6"

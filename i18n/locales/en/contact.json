@@ -8,7 +8,7 @@
   "message": "Message",
   "submit": "Send",
   "success": "Your message has been sent successfully",
-  "error": "Oups, an error occurred while sending your message",
+  "error": "I couldn’t receive your message. Please try the email address below.",
   "budget": "Budget",
   "subject_types": {
     "project": "Talk about a project",

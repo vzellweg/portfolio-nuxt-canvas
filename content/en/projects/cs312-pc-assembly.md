@@ -1,5 +1,5 @@
 ---
-name: PC Disassembly Lab
+name: PC Assembly Lab
 id: cs312-pc-assembly
 anchor: cs312-pc-assembly
 release: 2026
