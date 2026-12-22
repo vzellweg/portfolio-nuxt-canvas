@@ -7,7 +7,7 @@ export default defineAppConfig({
   email: 'vazellweg@gmail.com',
   // twitterUsername: '@',
   phone: '(+1) 206 450 5471',
-  openGraphImage: 'https://www.victorz.dev/projects/accessible-inaturalist.jpg',
+  openGraphImage: 'https://www.victorz.dev/og-image.jpg',
   socials: {
     github: 'https://github.com/vzellweg',
     linkedin: 'https://www.linkedin.com/in/vzellweg/',
