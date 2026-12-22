@@ -5,7 +5,7 @@ anchor: bis-orbital-data-centers
 release: 2026
 date: 2026-11-11
 image: /projects/bis-orbital-data-centers.jpg
-link: https://demo.oregonstate.education/bis-471-571-orbital-data-centers/
+link: https://demo.oregonstate.education/bis-orbital-data-centers/
 layout: project
 featured: true
 tags: ["Three.js", "Vue.js", "Tailwind", "Accessibility"]

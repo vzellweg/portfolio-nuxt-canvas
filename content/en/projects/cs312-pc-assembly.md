@@ -5,7 +5,7 @@ anchor: cs312-pc-assembly
 release: 2026
 date: 2026-11-06
 image: /projects/cs312-pc-assembly.jpg
-link: https://demo.oregonstate.education/bis-471-571-pc-assembly/
+link: https://demo.oregonstate.education/bis-pc-assembly/
 layout: project
 featured: true
 tags: ["Three.js", "TypeScript", "Vue.js", "Accessibility"]
