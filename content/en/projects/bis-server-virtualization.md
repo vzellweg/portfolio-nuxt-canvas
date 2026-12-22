@@ -5,7 +5,7 @@ anchor: bis-server-virtualization
 release: 2026
 date: 2026-11-11
 image: /projects/bis-server-virtualization.jpg
-link: https://demo.oregonstate.education/bis-471-571-server-virtualization/
+link: https://demo.oregonstate.education/bis-server-virtualization/
 layout: project
 featured: true
 tags: ["Three.js", "Vue.js", "Tailwind", "Accessibility"]
