@@ -2,7 +2,7 @@
 import { Toaster } from 'vue-sonner'
 import 'vue-sonner/style.css'
 
-const runtimeConfig = useRuntimeConfig()
+const siteConfig = useSiteConfig()
 const appConfig = useAppConfig()
 const { appName, email } = useAppConfig()
 const { t, locale } = useI18n()
@@ -45,7 +45,7 @@ useSeoMeta({
   ogType: 'website',
   ogTitle: appConfig.appName,
   ogDescription: () => t('global.app_description'),
-  ogUrl: () => runtimeConfig.public.siteUrl,
+  ogUrl: siteConfig.url,
   ogImage: appConfig.openGraphImage,
   ogLocale: () => locale.value,
   twitterTitle: appConfig.appName,
