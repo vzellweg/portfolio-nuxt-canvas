@@ -4,7 +4,7 @@ id: surveying-simulations
 anchor: surveying-simulations
 release: 2023-2025
 image: /projects/surveying-simulations.jpg
-link: https://demo.oregonstate.education/ce-365-simple-curve-lab/#/
+link: https://demo.oregonstate.education/ce-365-spiral-curve-lab/
 layout: project
 featured: true
 tags: ["Three.js", "Blender", "Vue.js", "GSAP", "PTGui"]
